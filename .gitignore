@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+# outputs and caches written by the notebooks
+results_scenarios/
+results_provenance/
+results_baselines/

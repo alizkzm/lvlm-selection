@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+torch
+transformers>=4.49
+accelerate
+datasets>=2.19
+huggingface_hub
+pillow
+matplotlib
+einops
+timm
+sentencepiece
+protobuf
