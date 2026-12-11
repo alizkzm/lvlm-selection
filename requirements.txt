@@ -1,0 +1,11 @@
+numpy
+pandas
+pyyaml
+pillow
+torch
+transformers>=4.49
+accelerate
+datasets>=2.19
+huggingface_hub
+sentencepiece
+protobuf

@@ -1,0 +1,40 @@
+# Orbit and the baselines on BLINK, MMMU and ScienceQA with the paper's 16 frozen LVLMs.
+models:
+  Qwen2-VL-2B: Qwen/Qwen2-VL-2B-Instruct
+  Qwen2-VL: Qwen/Qwen2-VL-7B-Instruct
+  Qwen2.5-VL-3B: Qwen/Qwen2.5-VL-3B-Instruct
+  Qwen2.5-VL: Qwen/Qwen2.5-VL-7B-Instruct
+  LLaVA-1.5: llava-hf/llava-1.5-7b-hf
+  LLaVA-1.5-13B: llava-hf/llava-1.5-13b-hf
+  LLaVA-NeXT-Vicuna-7B: llava-hf/llava-v1.6-vicuna-7b-hf
+  LLaVA-NeXT-13B: llava-hf/llava-v1.6-vicuna-13b-hf
+  LLaVA-NeXT-Mistral-7B: llava-hf/llava-v1.6-mistral-7b-hf
+  LLaVA-NeXT-8B: llava-hf/llama3-llava-next-8b-hf
+  LLaVA-OneVision-0.5B: llava-hf/llava-onevision-qwen2-0.5b-ov-hf
+  LLaVA-OneVision-0.5B-SI: llava-hf/llava-onevision-qwen2-0.5b-si-hf
+  LLaVA-OneVision: llava-hf/llava-onevision-qwen2-7b-ov-hf
+  LLaVA-OneVision-SI: llava-hf/llava-onevision-qwen2-7b-si-hf
+  Granite-Vision-2B: ibm-granite/granite-vision-3.2-2b
+  SmolVLM-Instruct: HuggingFaceTB/SmolVLM-Instruct
+benchmarks: [BLINK, MMMU, ScienceQA]
+gt_selected: groundtruth/openvlm_gt_selected.json
+gt_full: groundtruth/openvlm_gt_full.json
+gt_alias:
+  LLaVA-OneVision: LLaVA-OneVision-7B
+  LLaVA-OneVision-SI: LLaVA-OneVision-7B (SI)
+  LLaVA-OneVision-0.5B-SI: LLaVA-OneVision-0.5B (SI)
+  Granite-Vision-2B: granite-vision-3.2-2b
+  SmolVLM-Instruct: SmolVLM-Instruct
+image_dir: cache/images
+views_out: outputs/views.jsonl
+representations_out: outputs/representations.jsonl
+scores_out: outputs/scores.csv
+seed: 0
+max_image_px: 1048576
+versions: [reorder, cand_swap, cand_rotate]
+perm_max_k: 5
+min_items: 10
+max_items: null
+representations:
+  min_items: 40
+  profile_items: 300

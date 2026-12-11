@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+# image cache and outputs written by the scripts
+cache/
+outputs/
